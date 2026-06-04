@@ -1,0 +1,26 @@
+time_ms,process_type,pid,state,page,message
+328365640,writer,3148,INITIALIZED,-1,Shared memory initialized
+328365640,writer,3148,WAITING,-1,Waiting for a free page
+328365641,writer,3148,WRITING,2,Writer PID=3148 iteration=1 wrote to page=2
+328366353,writer,3148,RELEASING,2,Page is ready to read
+328366354,writer,3148,WAITING,-1,Waiting for a free page
+328366355,writer,3148,WRITING,1,Writer PID=3148 iteration=2 wrote to page=1
+328367849,writer,3148,RELEASING,1,Page is ready to read
+328367850,writer,3148,WAITING,-1,Waiting for a free page
+328367851,writer,3148,WRITING,10,Writer PID=3148 iteration=3 wrote to page=10
+328369224,writer,3148,RELEASING,10,Page is ready to read
+328369225,writer,3148,WAITING,-1,Waiting for a free page
+328369226,writer,3148,WRITING,4,Writer PID=3148 iteration=4 wrote to page=4
+328370704,writer,3148,RELEASING,4,Page is ready to read
+328370705,writer,3148,WAITING,-1,Waiting for a free page
+328370706,writer,3148,WRITING,6,Writer PID=3148 iteration=5 wrote to page=6
+328371927,writer,3148,RELEASING,6,Page is ready to read
+328371928,writer,3148,WAITING,-1,Waiting for a free page
+328371932,writer,3148,WRITING,8,Writer PID=3148 iteration=6 wrote to page=8
+328372941,writer,3148,RELEASING,8,Page is ready to read
+328372942,writer,3148,WAITING,-1,Waiting for a free page
+328372945,writer,3148,WRITING,7,Writer PID=3148 iteration=7 wrote to page=7
+328374125,writer,3148,RELEASING,7,Page is ready to read
+328374126,writer,3148,WAITING,-1,Waiting for a free page
+328374127,writer,3148,WRITING,9,Writer PID=3148 iteration=8 wrote to page=9
+328375509,writer,3148,RELEASING,9,Page is ready to read

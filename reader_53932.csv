@@ -1,0 +1,2 @@
+time_ms,process_type,pid,state,page,message
+328242250,reader,53932,ERROR,-1,OpenFileMappingW failed. Start Writer first.
